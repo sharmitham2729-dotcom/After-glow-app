@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Afterglow",
+    "slug": "afterglow-camera",
+    "owner": "afterglow-sharmitha2729",
+    "extra": {
+      "eas": {
+        "projectId": "97924336-ff5a-4465-b5ae-fa66dc909463"
+      }
+    },
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "scheme": "afterglow",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.afterglow.camera",
+      "permissions": ["CAMERA", "RECORD_AUDIO"],
+      "versionCode": 2
+    },
+    "ios": {
+      "bundleIdentifier": "com.afterglow.camera"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Afterglow to capture your memories.",
+          "microphonePermission": "Allow audio for your videos.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Save your memories to your device.",
+          "savePhotosPermission": "Save your memories to your device.",
+          "granularPermissions": ["photo", "video"]
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
