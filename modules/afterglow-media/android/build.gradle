@@ -1,0 +1,17 @@
+apply plugin: 'com.android.library'
+apply plugin: 'expo-module-gradle-plugin'
+
+group = 'com.afterglow.media'
+version = '0.1.0'
+android {
+  namespace 'com.afterglow.media'
+  compileSdk rootProject.ext.compileSdkVersion
+  buildToolsVersion rootProject.ext.buildToolsVersion
+  defaultConfig { versionCode 1; versionName '0.1.0'; minSdkVersion 24 }
+}
+dependencies {
+  // Match expo-video's Media3 version to avoid runtime binary conflicts.
+  implementation 'androidx.media3:media3-transformer:1.8.0'
+  implementation 'androidx.media3:media3-effect:1.8.0'
+  implementation 'androidx.exifinterface:exifinterface:1.4.1'
+}
