@@ -1,0 +1,38 @@
+{
+  "name": "afterglow-camera",
+  "version": "0.1.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "postinstall": "node scripts/fix-gradle.cjs"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/netinfo": "11.5.2",
+    "@supabase/supabase-js": "^2.99.0",
+    "afterglow-media": "file:modules/afterglow-media",
+    "expo": "~55.0.0",
+    "expo-camera": "~55.0.23",
+    "expo-clipboard": "~55.0.17",
+    "expo-crypto": "~55.0.19",
+    "expo-dev-client": "~55.0.41",
+    "expo-file-system": "~55.0.26",
+    "expo-media-library": "~55.0.21",
+    "expo-modules-core": "~55.0.27",
+    "expo-secure-store": "~55.0.18",
+    "expo-video": "~55.0.21",
+    "react": "19.2.0",
+    "react-native": "0.83.10",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-url-polyfill": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.0",
+    "prettier": "3.6.2",
+    "typescript": "~5.9.2"
+  }
+}
